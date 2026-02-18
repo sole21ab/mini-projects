@@ -1,0 +1,17 @@
+.secondary {
+    background: #64748b;
+}
+
+.secondary:hover {
+    background: #475569;
+}
+
+.dark-mode {
+    background: #0f172a;
+    color: #af9887e1;
+}
+
+.dark-mode .card {
+    background:#d6beace1;
+    color: #b19987e1;
+}
